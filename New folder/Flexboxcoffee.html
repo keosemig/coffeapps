@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Coffee</title>
+    <link rel="stylesheet" href="Flexboxcoffee.css">
+    
+    <style>
+       .main_card{
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 50px 20px;
+        max-width: 1400px;
+        /* margin:  30px 10px 10px ; */
+        margin: auto;
+       }
+       .card{
+             width: calc(25% -20px);
+             min-width: 250px;
+             padding: 25px;
+             background-color: white;
+             border-radius: 12px;
+             text-align: center;
+             box-shadow:  0 4px 20px grey;
+             overflow: hidden;
+             display: flex;
+             flex-direction: column;
+             justify-content: space-between;
+             align-items: center;
+             transition: transfor 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card :hover{
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+         .card h2 {
+            font-size: 1.3rem; /* ពង្រីកឈ្មោះកាហ្វេ */
+            margin-bottom: 15px;
+            color: #4a3b32;
+        }
+        .card img {
+            width: 100%;
+            height: 200px; /* បង្កើនកម្ពស់រូបភាពឱ្យធំច្បាស់ */
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            transition: transform 0.5s ease;
+        }
+        .card:hover img {
+            transform: scale(1.06); /* លុបចោល height: 1px ចេញដើម្បីកុំឱ្យបាត់រូបភាព */
+        }
+        .card p {
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+        .card p:nth-of-type(2) {
+            font-weight: bold;
+            color: #7a5c43;
+            font-size: 1.2rem;  
+            margin-bottom: 20px;
+        }
+
+         /* Buttons នៅក្នុង Card */
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            background: #d4a373;
+            transition: background 0.3s ease;
+            width: 100%; 
+        }
+        button:hover {
+            background: goldenrod;
+        }    
+         
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>KEO COFFEE SHOP</h1>
+        <ul>
+            <li><a href="#"><b>Home</b></a></li>
+            <li><a href="http://127.0.0.1:5500/Menu.html"><b>Menu</b></a></li>
+            <li><a href="#"><b>Contact</b></a></li>
+            <li><a href="#"><b>About</b></a></li>
+        </ul>
+    </nav>
+    <!-- hero <section  -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Fresh Coffee Everyday</h1>
+            <p class="hero-subtitle">Enjoy the best coffee</p>
+            <a href="#order" class="btn-order">Order now</a>
+        </div>
+    </section>
+    <div class="main_card">
+
+        <div class="card" >
+            <h2>LUNGO COFFEE</h2>
+             <img src="https://espressoescape.com/wp-content/uploads/2025/01/lungo-coffee-guide-brewing-enjoying-espresso50-768x768.jpg" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>DOPPIO</h2>
+             <img src="https://espressorivo.com/wp-content/uploads/2024/02/Doppio-coffee-1024x778.webp" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>HOT COFFEE</h2>
+             <img src="HOT COFFEE.png" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>EXPRSSO</h2>
+             <img src="https://tse2.mm.bing.net/th/id/OIP.q3taNAe_jFWukib99tw-tAHaHa?r=0&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>HOT COFFEE</h2>
+             <img src="HOT COFFEE.png" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>CUPPUCINO</h2>
+             <img src="https://tse2.mm.bing.net/th/id/OIP.Pe-S01F7qQmyT8Md6QyK_wHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>MOCHA</h2>
+             <img src="https://th.bing.com/th/id/OSK.HEROzTbr7UaVnVqXOHXPtUQ96JiJmKYgHxFZiSdw8xqosgI?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+          <div class="card" >
+            <h2>AMERICANO</h2>
+             <img src="https://www.spoton.com/blog/content/images/2024/04/espresso-shot-coffee-1.jpeg" alt="">
+             <p>Smooth drink</p>
+             <p>price: 2.5 $</p>
+             <button type="buy">Buy</button>
+        </div>
+       
+    </div>
+    <footer>
+        <p>www.coffeeshop2026</p>
+    </footer>
+</body>
+</html>

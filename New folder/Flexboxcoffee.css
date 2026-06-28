@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;  
+    background-color: #4a3b32;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+nav h1 {
+    font-size: 2rem;  
+    letter-spacing: 2px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px; 
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px; 
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    }
+nav ul li a:hover {
+    color: goldenrod;
+}
+.hero {
+    position: relative;
+    height: 30vh;
+    background-color: #e45ee7;
+    /* background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
+                        url('https://tse3.mm.bing.net/th/id/OIP.CxtQnyHJhyf1BUbxHV3IfAHaFj?r=0&w=1000&h=750&rs=1&pid=ImgDetMain&o=7&rm=3') center/cover no-repeat; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 48px; 
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.hero-subtitle {
+    font-size: 16px; 
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+.btn-order {
+    display: inline-block;
+    background-color: #D2691E;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: capitalize;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.btn-order:hover {
+    transform: scale(1.05);
+}
+
+footer{
+    background: rgb(119, 48, 7);
+    text-align: center;
+    padding: 20px;
+    
+}

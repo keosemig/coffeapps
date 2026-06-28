@@ -1,0 +1,35 @@
+.menu-table {
+    width: 900px;             
+    margin: 30px auto;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 30px;           
+}
+
+.menu-table th,
+.menu-table td {
+    border: 2px solid black;
+    padding: 22px 35px;         
+}
+
+.th {
+    background-color: #8ef0d0;
+    font-weight: bold;
+}
+
+.td {
+    background-color: #66af12;
+}
+.hero {
+    position: relative;
+    height: 30vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
+                        url('https://tse3.mm.bing.net/th/id/OIP.CxtQnyHJhyf1BUbxHV3IfAHaFj?r=0&w=1000&h=750&rs=1&pid=ImgDetMain&o=7&rm=3') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+ 
